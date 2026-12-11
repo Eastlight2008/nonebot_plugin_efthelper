@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.so
+
+# 构建产物
+build/
+dist/
+dist2/
+dist_new/
+*.whl
+*.tar.gz
+
+# 虚拟环境 / 本地环境
+.venv/
+venv/
+.env
+.env.*
+
+# 本地缓存与临时文件
+.nb-cache/
+.cache/
+*.7z
+*.log
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
